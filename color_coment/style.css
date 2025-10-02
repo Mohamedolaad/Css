@@ -1,0 +1,18 @@
+h1 {
+    /* ways of coloring */
+
+    /* 1st; using just color: red; */
+
+/* color: rgb( 125,0, 0); */
+
+/* 3rd: hexadecimal*/
+color: #00ff00 ;
+
+}
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+ div [
+
+ ]

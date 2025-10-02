@@ -1,0 +1,15 @@
+h1 {
+
+color: red;
+}
+body {
+    background-color: blueviolet;
+
+background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVJXeyIzehrBL8RHUJHtDKEK_B_4-tDChEnQ&s);
+
+background-repeat:no-repeat  ;
+background-position:center ;
+background-size:cover;
+background-attachment: fixed;
+
+}

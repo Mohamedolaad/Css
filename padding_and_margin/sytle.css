@@ -1,0 +1,19 @@
+div {
+
+background-color:black;
+
+    border: 20px solid red;
+    color: chartreuse;
+
+
+padding-top: 15px;
+padding-right: 15px;
+padding-bottom: 15px;
+padding-left: 15px;
+
+
+margin: 20px;
+inline-size: none;
+
+}
+

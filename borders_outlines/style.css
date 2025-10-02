@@ -1,0 +1,13 @@
+h1 {
+
+border-style: solid;
+border-width: 10px;
+border-color: brown;
+border-radius: 15px;
+
+outline-style: dotted;
+outline-width: 10px;
+outline-offset: 3px;
+
+
+}
